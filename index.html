@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Happy New Year, Catrina</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Caveat:wght@500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <linearGradient id="pt" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="-74">
+                <stop offset="0" stop-color="#c2185b" />
+                <stop offset=".3" stop-color="#ee4f8f" />
+                <stop offset=".7" stop-color="#ffb0cf" />
+                <stop offset="1" stop-color="#fff1f7" />
+            </linearGradient>
+            <linearGradient id="bd" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#e8f4b4" />
+                <stop offset=".6" stop-color="#a9d35a" />
+                <stop offset="1" stop-color="#6fa63c" />
+            </linearGradient>
+            <path id="pp" d="M0 0C-22 -14 -27 -46 -4 -73C0 -77 0 -77 4 -73C27 -46 22 -14 0 0Z" />
+            <g id="lily">
+                <g fill="url(#pt)" stroke="#ffd9e8" stroke-width="1">
+                    <use href="#pp" transform="rotate(30)" />
+                    <use href="#pp" transform="rotate(150)" />
+                    <use href="#pp" transform="rotate(270)" />
+                    <use href="#pp" />
+                    <use href="#pp" transform="rotate(120)" />
+                    <use href="#pp" transform="rotate(240)" />
+                </g>
+                <g stroke="#c2185b" stroke-width="1.6" opacity=".55" fill="none">
+                    <path d="M0 -6V-58" />
+                    <path d="M0 -6V-58" transform="rotate(60)" />
+                    <path d="M0 -6V-58" transform="rotate(120)" />
+                    <path d="M0 -6V-58" transform="rotate(180)" />
+                    <path d="M0 -6V-58" transform="rotate(240)" />
+                    <path d="M0 -6V-58" transform="rotate(300)" />
+                </g>
+                <g fill="#9c1650" opacity=".7">
+                    <circle cx="-5" cy="-20" r="1.4" />
+                    <circle cx="6" cy="-26" r="1.4" />
+                    <circle cx="-4" cy="-34" r="1.3" />
+                    <circle cx="17" cy="10" r="1.4" />
+                    <circle cx="12" cy="18" r="1.3" />
+                    <circle cx="-17" cy="10" r="1.4" />
+                    <circle cx="-12" cy="20" r="1.3" />
+                    <circle cx="-18" cy="-8" r="1.3" />
+                    <circle cx="18" cy="-9" r="1.3" />
+                </g>
+                <g stroke="#b9c46a" stroke-width="2" fill="#d9772b">
+                    <path d="M0 0L-18 -34M0 0L3 -42M0 0L19 -30M0 0L-26 -8M0 0L24 4" />
+                    <ellipse cx="-18" cy="-36" rx="3" ry="5" />
+                    <ellipse cx="3" cy="-44" rx="3" ry="5" />
+                    <ellipse cx="19" cy="-32" rx="3" ry="5" />
+                    <ellipse cx="-27" cy="-9" rx="5" ry="3" />
+                    <ellipse cx="25" cy="4" rx="5" ry="3" />
+                </g>
+            </g>
+            <path id="bud" d="M0 0C-13 -20 -13 -52 0 -80C13 -52 13 -20 0 0Z" fill="url(#bd)" stroke="#86b44a"
+                stroke-width="1" />
+            <path id="leaf" d="M0 0C-15 -18 -15 -52 0 -78C15 -52 15 -18 0 0Z" fill="#2f6b3f" stroke="#245832"
+                stroke-width="1" />
+        </defs>
+    </svg>
+
+    <canvas id="fx"></canvas>
+    <button id="backBtn" aria-label="Back to the bouquet" hidden>← Back</button>
+    <button id="musicBtn" aria-label="Play or pause music" hidden>🎵</button>
+
+    <main id="scene">
+        <p class="kicker">I wrote you a letter ✉️</p>
+        <div class="row">
+            <svg class="bouquet" viewBox="0 0 260 340" role="img" aria-label="Bouquet of pink lilies">
+                <path d="M40 100L80 150L62 204L26 172Z" fill="#f4b3cb" />
+                <path d="M222 94L190 150L206 206L242 172Z" fill="#f8c9d9" />
+                <path d="M66 46L152 34L172 112L90 122Z" fill="#f7cbd9" />
+                <path d="M150 58L218 72L198 112L160 102Z" fill="#eadbc9" />
+                <path d="M58 70L100 56L112 150L64 140Z" fill="#f5bfd2" />
+                <use href="#leaf" transform="translate(100 120) rotate(-48) scale(.8)" />
+                <use href="#leaf" transform="translate(150 120) rotate(40) scale(.85)" />
+                <use href="#leaf" transform="translate(128 118) rotate(8) scale(.85)" />
+                <use href="#leaf" transform="translate(190 140) rotate(62) scale(.7)" />
+                <use href="#bud" transform="translate(84 112) rotate(-24) scale(.62)" />
+                <use href="#bud" transform="translate(128 108) rotate(-2) scale(.7)" />
+                <use href="#bud" transform="translate(158 112) rotate(16) scale(.64)" />
+                <use href="#bud" transform="translate(184 124) rotate(34) scale(.56)" />
+                <use href="#lily" transform="translate(84 150) scale(0.72) rotate(-18)" />
+                <use href="#lily" transform="translate(170 140) scale(0.70) rotate(16)" />
+                <use href="#lily" transform="translate(124 170) scale(0.81) rotate(4)" />
+                <use href="#lily" transform="translate(192 168) scale(0.55) rotate(30)" />
+                <use href="#lily" transform="translate(64 178) scale(0.55) rotate(-30)" />
+                <path d="M62 194L112 178L150 190L202 178L216 202L192 246L130 258L80 246L56 216Z" fill="#e9d8c4" />
+                <path d="M80 246L112 178L130 258Z" fill="#dcc7b0" />
+                <path d="M150 190L202 178L192 246L140 252Z" fill="#f0e2d0" />
+                <path d="M56 216L80 246L72 266L46 234Z" fill="#f2a9c3" />
+                <path d="M216 202L192 246L206 266L232 230Z" fill="#f6bdd1" />
+                <path d="M82 248L178 248L154 326L106 326Z" fill="#f4b2c8" />
+                <path d="M130 252L154 326L140 326Z" fill="#eca0bb" />
+                <path d="M126 268L108 318L120 326L136 274Z" fill="#f6eed6" stroke="#e2d3ae" />
+                <path d="M134 268L154 316L142 326L128 274Z" fill="#f6eed6" stroke="#e2d3ae" />
+                <ellipse cx="108" cy="262" rx="24" ry="10" fill="#f6eed6" stroke="#e2d3ae"
+                    transform="rotate(-18 108 262)" />
+                <ellipse cx="152" cy="262" rx="24" ry="10" fill="#f6eed6" stroke="#e2d3ae"
+                    transform="rotate(18 152 262)" />
+                <circle cx="130" cy="266" r="8" fill="#efe4c4" stroke="#e2d3ae" />
+            </svg>
+            <button class="env" id="envBtn" aria-label="Open the letter">
+                <svg viewBox="0 0 180 128">
+                    <rect x="4" y="4" width="172" height="120" rx="8" fill="#fff6e6" stroke="#ffd98a"
+                        stroke-width="3" />
+                    <path d="M6 8L90 74L174 8" fill="none" stroke="#e7c27a" stroke-width="3" />
+                    <circle cx="90" cy="74" r="20" fill="#e0508f" />
+                    <use href="#lily" transform="translate(90 84) scale(0.29)" />
+                </svg>
+                <span>Tap the letter</span>
+            </button>
+        </div>
+    </main>
+
+    <section id="view" class="closed" hidden>
+        <div class="cover" id="cover" tabindex="0" role="button" aria-label="Swipe to open the letter">
+            <svg viewBox="-90 -90 180 180" class="coverlily">
+                <use href="#lily" transform="scale(1.1)" />
+            </svg>
+            <h2>For Catrina</h2>
+            <p class="swipe">Swipe to open <span>›››</span></p>
+        </div>
+        <div class="inside" id="inside">
+            <h1>Happy New Year 2027 🎆</h1>
+            <article class="paper">
+                <b>Dear Catrina,</b>
+                <p>Thank you, Because meeting you made my new year special.</p>
+                <p>I pray that next year you will still be the same woman beside me, the Catrina I fell on April 11,
+                    2026.</p>
+                <p>The Catrina I became close on October 17, 2026, when you said I looked like a dog, and stupid me who
+                    has no clue what is happening said "Yes" and I can't believe that single "Yes" would be the reason
+                    why we got close and now that insult became my favorite insult of this year, not because that it is
+                    true but because for the very first time I saw you laugh and that's the moment I said "This is the
+                    one, the one that I wish to be with, the one I wish to grow up with" and if it's in God's will, may
+                    he strengthen our bond.</p>
+                <span class="sig">♡</span>
+            </article>
+            <h2>Our 2026 memories </h2>
+            <p class="hint">Swipe to see them </p>
+            <div class="track" id="track"></div>
+            <div class="dots" id="dots"></div>
+            <div class="end">Happy New Year, Catrina! </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>
